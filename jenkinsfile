@@ -26,5 +26,6 @@ node {
             npm run start 
         """
         echo "Deployment completed successfully."
+        echo "Application is running on port 3000."
     }
 }
