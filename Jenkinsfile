@@ -27,5 +27,6 @@ node {
         """
         echo "Deployment completed successfully."
         echo "Application is running on port 3000."
+        echo "You can access the application at http://<your-server-ip>:3000"
     }
 }
