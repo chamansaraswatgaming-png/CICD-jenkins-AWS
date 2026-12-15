@@ -25,5 +25,6 @@ node {
             sudo fuser -k 3000/tcp || true
             npm run start 
         """
+        echo "Deployment completed successfully."
     }
 }
